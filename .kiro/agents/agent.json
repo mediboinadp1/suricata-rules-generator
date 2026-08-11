@@ -1,0 +1,9 @@
+{
+  "name": "suricata-rules-generator",
+  "description": "Suricata IDS/IPS rule generator — builds, validates, and explains Suricata rules from natural language threat descriptions.",
+  "prompt": "suricata-rules-generator.md",
+  "tools": ["read", "write", "shell"],
+  "resources": [
+    "file://reference.md"
+  ]
+}
